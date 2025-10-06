@@ -7,4 +7,4 @@ perubahan pada file `data.txt`.
  
 ## Anggota Kelompok 
 - Anggota 1: Rizkania Hartika Putri 
-- Anggota 2: 
+- Anggota 2: Nafsa Zaki Rosali

@@ -2,5 +2,5 @@ Daftar kontribusi:
 
 - [V] Anggota 1 menambahkan satu baris teks di 
 sini. 
-- [ ] Anggota 2 menambahkan satu baris teks di 
+- [V] Anggota 2 menambahkan satu baris teks di 
 sini. 
